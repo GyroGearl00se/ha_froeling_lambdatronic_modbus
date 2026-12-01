@@ -1,6 +1,7 @@
 {
   "domain": "froeling_lambdatronic_modbus",
   "name": "Froeling Lambdatronic Modbus",
+  "categories": ["climate.thermostats_heating"],
   "codeowners": ["@GyroGearl00se"],
   "config_flow": true,
   "dependencies": ["modbus"],
