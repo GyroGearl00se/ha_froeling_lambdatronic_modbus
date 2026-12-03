@@ -225,7 +225,7 @@ ENTITY_DEFINITIONS = {
             "register": 40001,
             "unit": "°C",
             "scaling": 2,
-            "min": 70,
+            "min": 40,
             "max": 90,
             "type": "number",
             "device_class": "temperature",
